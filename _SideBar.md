@@ -6,4 +6,6 @@
 ---
 # [Technical Report](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report)
 ---
+# [References](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/References)
+---
 # [Conclusions & Acknowledgments](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Conclusions%E2%80%90Acknowledgments)
