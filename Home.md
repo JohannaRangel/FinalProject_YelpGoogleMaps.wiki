@@ -11,6 +11,7 @@
 ## Guidelines<br />
 ---
 ## Executive Summary<br />
+## [Executive Summary](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary)
 * Metodology
 ---
 ## Technical Report<br />
