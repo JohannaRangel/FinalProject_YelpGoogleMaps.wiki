@@ -8,46 +8,47 @@
 
 # Final Project - Yelp_GoogleMaps
 
+## Guidelines
 <details>
 
- **<summary>Guidelines</summary>**  
+ **<summary></summary>**  
 
-<div id='id0' /> 
+<div id='id_0' /> 
 
 Generalities
 
-[Go to the top of the guidelines](#id0)
+[Go to the top of the guidelines](#id_0)
 
 </details>
 
 ---
 <details>
-
- **<summary>Executive Summary</summary>**  
-<div id='id00' /> 
+## Executive Summary
+ **<summary></summary>**  
+<div id='id_00' /> 
 
 **Title**
 # Sentiment Analysis in Reviews of Beauty Establishments
 <br />
 
 **Indice**
-1. [Introducción](#idRE1)
-2. [Metodología](#idRE2)
-3. [Análisis de Datos](#idRE3)
-4. [Resultados y Conclusiones](#idRE4)
-5. [Recomendaciones](#idRE5)
-6. [Anexos](#idRE6)
+1. [Introducción](#idFP1)
+2. [Metodología](#idFP2)
+3. [Análisis de Datos](#idFP3)
+4. [Resultados y Conclusiones](#idFP4)
+5. [Recomendaciones](#idFP5)
+6. [Anexos](#idFP6)
 <br />
 
-<div id='idRE1' />
+<div id='idFP1' />
 
 ### Introducción
 
 <br />
-[Ir al índice del Resumen Ejecutivo](#id00)
+[Go to the top of the Executive Summary](#id_00)
 <br />
 
-<div id='idRE2' />
+<div id='idFP2' />
  
 ### Metodología
 El Cross-Industry Standard Process for Data Mining (CRISP-DM) es una metodología estándar ampliamente utilizada para proyectos de minería de datos y análisis predictivo, sin embargo; sus pasos son igualmente aplicables al análisis exploratorio de datos (EDA) en los cuales nos hemos basado.<br />
@@ -135,8 +136,7 @@ Se generaron informe técnico y ejecutivo, además de visualizaciones atractivas
 
 </details>
 
-## Guidelines<br />
-## Executive Summary<br />
+
 ## Technical Report<br />
 ## Conclusions and Acknowledgments<br />
 ## Contributors<br />
