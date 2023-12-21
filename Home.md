@@ -8,14 +8,18 @@
 
 # Final Project - Yelp_GoogleMaps
 
-## Guidelines [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Guidelines)
----
-## Executive Summary [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary)
----
-## Technical Report [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report)
----
-## Conclusions and Acknowledgments [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Conclusions%E2%80%90Acknowledgments)
----
+## Guidelines [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Guidelines)<br />
+This section you will find essential links to all documentation that guided our project, including general guidelines, the overall repository for final projects, and the specific repository for our Yelp and Google Maps analysis. This encompasses everything from project specifications to the evaluation rubric that shaped our project journey.
+
+## Executive Summary [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary)<br />
+The executive summary offers a concise overview of the project, highlighting key objectives, methodologies, and major findings. It serves as a quick reference for stakeholders seeking a brief insight into the project.
+
+## Technical Report [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report)<br />
+The technical report delves into the project's technical aspects, methodologies, and implementation details. It is intended for a more in-depth audience, including developers, data scientists, and technical stakeholders.
+
+## Conclusions & Acknowledgments [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Conclusions%E2%80%90Acknowledgments)<br />
+In this section, you'll find the project's key conclusions, summarizing major findings and outcomes. Additionally, acknowledgments express gratitude to those who contributed to the project's success.
+
 ## Contributors<br />
 
 | <img src="https://avatars.githubusercontent.com/u/137807368?v=4" width=115><br>Francisco Rombini | <img src="https://avatars.githubusercontent.com/u/135461711?v=4" width=115><br>Gabriel Verón | <img src="https://avatars.githubusercontent.com/u/120042696?v=4" width=115><br>Gretel Sanchez | <img src="https://avatars.githubusercontent.com/JohannaRangel" width=115><br>Johanna Rangel | <img src="https://avatars.githubusercontent.com/u/121000341?v=4" width=115><br>Uriel Cerecero
