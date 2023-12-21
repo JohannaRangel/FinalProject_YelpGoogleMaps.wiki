@@ -1,4 +1,4 @@
-# [Executive Summary](Executive-Summary)
+# [Executive Summary](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary)
 * Metodology
 * Introduction 2
 ---
