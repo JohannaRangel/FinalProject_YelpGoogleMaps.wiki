@@ -4,6 +4,6 @@
 ---
 # [Executive Summary]()
 ---
-# [Technical Report](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical-Report)
+# [Technical Report](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report)
 ---
-# [Conclusions & Acknowledgments](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Conclusions-Acknowledgments)
+# [Conclusions & Acknowledgments](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/)
