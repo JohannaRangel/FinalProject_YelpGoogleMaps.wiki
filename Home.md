@@ -9,7 +9,7 @@
 # Final Project - Yelp_GoogleMaps
 
 ## Guidelines [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Guidelines)<br />
-This section you will find essential links to all documentation that guided our project, including general guidelines, the overall repository for final projects, and the specific repository for our Yelp and Google Maps analysis. This encompasses everything from project specifications to the evaluation rubric that shaped our project journey.
+In this section you will find essential links to all documentation that guided our project, including general guidelines, the overall repository for final projects, and the specific repository for our Yelp and Google Maps analysis. This encompasses everything from project specifications to the evaluation rubric that shaped our project journey.
 
 ## Executive Summary [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary)<br />
 The executive summary offers a concise overview of the project, highlighting key objectives, methodologies, and major findings. It serves as a quick reference for stakeholders seeking a brief insight into the project.
