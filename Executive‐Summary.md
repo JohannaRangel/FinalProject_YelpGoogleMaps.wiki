@@ -7,4 +7,8 @@ To employ data science techniques, sentiment analysis, and machine learning to a
 This project is tailored for owners and managers of beauty establishments, as well as industry professionals who are keen on enhancing the quality of their services and customer satisfaction.
 
 ## Impact Mapping
+The Impact Map aims to define desired outcomes, identify key people groups that will influence these outcomes, specify the required contributions from each actor to achieve objectives, and provide a clear vision of the expected impacts.
+
+![mapping](https://github.com/JohannaRangel/ProyectoFinal_YelpGoogleMaps/raw/main/assets/Impact%20Mapping.png)
+
 
