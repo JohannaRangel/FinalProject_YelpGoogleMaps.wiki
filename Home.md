@@ -8,7 +8,7 @@
 
 # Final Project - Yelp_GoogleMaps
 
-## Guidelines<br />
+## Guidelines [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Guidelines)
 ---
 ## Executive Summary [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary)
 * Metodology
