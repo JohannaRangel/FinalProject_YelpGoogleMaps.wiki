@@ -1,4 +1,4 @@
 Welcome to the References page! Here, we've compiled a curated list of invaluable resources and links that served as essential references during the development of our project. Explore these references to delve deeper into the insights, methodologies, and best practices that influenced and guided our project journey.
 
 
-* Durante nuestra investigación sobre las metodologías que emplearíamos en el proyecto, encontramos una página que nos proporcionó estadísticas actualizadas sobre la relevancia de los métodos ágiles. La página explora cómo y por qué las organizaciones los están adoptando. Puedes consultar las estadísticas aquí: [Estadísticas Ágiles](https://echometerapp.com/es/estados-agiles/)
+* When researching methodologies for our project, we came across a page that provided updated statistics on the relevance of agile methods. The page delves into how and why organizations are adopting them. You can explore the statistics here: [Agile States](https://echometerapp.com/es/estados-agiles/)
