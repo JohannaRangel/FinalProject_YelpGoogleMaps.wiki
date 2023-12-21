@@ -1,8 +1,8 @@
 # [Home](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki)
---
+---
 # [Guidelines](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Guidelines)
 ---
-# [Executive Summary](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary)
+# [Executive Summary]()
 ---
 # [Technical Report](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical-Report)
 ---
