@@ -18,6 +18,7 @@ The executive summary offers a concise overview of the project, highlighting key
 The technical report delves into the project's technical aspects, methodologies, and implementation details. It is intended for a more in-depth audience, including developers, data scientists, and technical stakeholders.
 
 ## References [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/References)
+Here, we've compiled a curated list of invaluable resources and links that served as essential references during the development of our project.
 
 ## Conclusions & Acknowledgments [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Conclusions%E2%80%90Acknowledgments)<br />
 In this section, you'll find the project's key conclusions, summarizing major findings and outcomes. Additionally, acknowledgments express gratitude to those who contributed to the project's success.
