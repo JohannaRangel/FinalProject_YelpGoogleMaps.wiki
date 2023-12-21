@@ -1,4 +1,4 @@
-### Welcome to the wiki!
+# Welcome to the wiki!
 
 > [!IMPORTANT]
 > _This activity (purely educational) corresponds to the final project of Bootcamp Henry - Data Science. It is part of our portfolio of practices that has allowed us to improve Data Science skills with real-world problems and data sets._
@@ -22,8 +22,9 @@ Generalities
 </details>
 
 ---
-<details>
 ## Executive Summary
+<details>
+
  **<summary></summary>**  
 <div id='id_00' /> 
 
@@ -33,6 +34,7 @@ Generalities
 
 **Indice**
 1. [Introducción](#idFP1)
+[[my internal link|#idFP2]]
 2. [Metodología](#idFP2)
 3. [Análisis de Datos](#idFP3)
 4. [Resultados y Conclusiones](#idFP4)
