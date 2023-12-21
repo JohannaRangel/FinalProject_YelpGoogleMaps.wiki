@@ -14,7 +14,7 @@
 ---
 ## Technical Report [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report)
 ---
-## Conclusions and Acknowledgments<br />
+## Conclusions and Acknowledgments [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Conclusions%E2%80%90Acknowledgments)
 ---
 ## Contributors<br />
 
