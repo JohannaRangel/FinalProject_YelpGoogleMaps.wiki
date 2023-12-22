@@ -33,6 +33,12 @@ This combination of methodologies provides us with the agility to adapt to chang
 </p>
 
 ## Team Roles
+* Francisco Rombini
+* Gabriel Verón
+* Gretel Sánchez
+* Johanna Rangel
+* Uriel Cerercero
+
 ## Implementation Plan
 
 
