@@ -1,13 +1,94 @@
 # Sentiment Analysis in Beauty Establishment Reviews
 
-## Overall Objective:
-To employ data science techniques, sentiment analysis, and machine learning to analyze reviews of beauty establishments on Google Maps and Yelp. The goal is to provide valuable insights for enhancing service quality and customer satisfaction in the beauty industry.
-
 ## Target Audience:
 This project is tailored for owners and managers of beauty establishments, as well as industry professionals who are keen on enhancing the quality of their services and customer satisfaction.
 
+## Overall Objective:
+To employ data science techniques, sentiment analysis, and machine learning to analyze reviews of beauty establishments on Google Maps and Yelp. The goal is to provide valuable insights for enhancing service quality and customer satisfaction in the beauty industry.
+
+**Customer Benefits**
+
+• Identification of improvement areas based on customer reviews and feedback.
+
+• Enhanced understanding of customer perception regarding various beauty services.
+
+• Predictive tools to anticipate and address potential issues before they impact the establishment's reputation.
+
+
+
 ## Impact Mapping
 The Impact Map aims to define desired outcomes, identify key people groups that will influence these outcomes, specify the required contributions from each actor to achieve objectives, and provide a clear vision of the expected impacts.
+
+### Goals
+
+**1. Improve Customer Satisfaction**
+* **Impact:** Increase customer satisfaction in beauty establishments.
+
+**2. Identify Areas for Improvement**
+
+* **Impact:** Identify and address areas for improvement in beauty services.
+
+**3. Optimize Marketing Strategies**
+
+* **Impact:** Enhance marketing strategies based on customer preferences.
+
+### Stakeholders
+
+**1. Owners and Managers of Beauty Establishments**
+
+* **Roles:** Decision-makers focused on improving service quality and customer satisfaction.
+
+* **Interests:** Enhancing the overall customer experience and optimizing operational efficiency.
+
+**2. Marketing Professionals**
+
+* **Roles:** Professionals responsible for developing and executing marketing and promotional strategies.
+
+* **Interests:** Utilizing customer insights to refine marketing approaches and increase customer engagement.
+
+**3. Data Analysts and Data Scientists**
+
+* **Roles:** Experts involved in the implementation of machine learning models and sentiment analysis.
+
+* **Interests:** Ensuring the successful deployment of data-driven solutions and deriving actionable insights from customer data.
+
+### Impacts
+
+**1. Improved Reputation**
+
+* **Achievement:** Through continuous attention and improvement of aspects mentioned in reviews.
+
+* **Key Focus Areas:** Proactively addressing issues highlighted in reviews to enhance the overall perception of the establishment.
+
+**2. Increased Customer Loyalty**
+
+* **Achievement:** By delivering services aligned with customer expectations and preferences.
+
+* **Strategic Approach:** Tailoring services and experiences to meet individual customer preferences to foster loyalty.
+
+**3. Optimization of Resources**
+
+* **Achievement:** Achieving efficient resource utilization by focusing on specific areas for improvement.
+
+* **Operational Efficiency:** Directing resources strategically based on insights to maximize operational efficiency and effectiveness.
+
+### Deliverables
+
+**1. Trained Machine Learning Model**
+
+* **Objective:** Accurate classification of reviews into positive, neutral, and negative categories.
+
+**2. Interactive Dashboard**
+
+* **Objective:** An interactive tool for exploring trends, sentiment analysis, and actionable insights.
+
+**3. Detailed Reports**
+
+* **Objective:** Specific reports tailored for owners and managers with concrete recommendations.
+
+**4. Technical Documentation**
+
+* **Objective:** Clear and comprehensible documentation of the machine learning model and sentiment analysis process.
 
 ![mapping](https://github.com/JohannaRangel/ProyectoFinal_YelpGoogleMaps/raw/main/assets/Impact%20Mapping.png)
 
@@ -32,7 +113,7 @@ This combination of methodologies provides us with the agility to adapt to chang
   <img src="https://github.com/JohannaRangel/ProyectoFinal_YelpGoogleMaps/raw/main/assets/methodology.png" width="800" alt="Mapping">
 </p>
 
-## Team Roles
+## Team Roles 
 * Francisco Rombini
 * Gabriel Verón
 * Gretel Sánchez
@@ -40,6 +121,7 @@ This combination of methodologies provides us with the agility to adapt to chang
 * Uriel Cerercero
 
 ## Implementation Plan
+
 
 
 
