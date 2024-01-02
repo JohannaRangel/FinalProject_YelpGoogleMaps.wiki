@@ -117,7 +117,7 @@ This combination of methodologies provides us with the agility to adapt to chang
 * Francisco Rombini
 * Gabriel Verón
 * Gretel Sánchez
-* Johanna Rangel - Machine Learning Engineers / Data Analysts
+* Johanna Rangel - Machine Learning Engineer / Data Analyst
 * Uriel Cerercero
 
 <p align="center">
