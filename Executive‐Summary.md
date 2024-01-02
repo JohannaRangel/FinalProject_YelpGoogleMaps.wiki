@@ -117,8 +117,12 @@ This combination of methodologies provides us with the agility to adapt to chang
 * Francisco Rombini
 * Gabriel Verón
 * Gretel Sánchez
-* Johanna Rangel
+* Johanna Rangel - Machine Learning Engineers / Data Analysts
 * Uriel Cerercero
+
+<p align="center">
+  <img src="https://github.com/JohannaRangel/ProyectoFinal_YelpGoogleMaps/raw/main/assets/roles2.png" width="800" alt="Mapping">
+</p>
 
 ## Implementation Plan
 
