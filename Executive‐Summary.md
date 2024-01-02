@@ -110,7 +110,7 @@ To effectively address our sentiment analysis project in the beauty industry, we
 This combination of methodologies provides us with the agility to adapt to changes, the structure for data science projects, and workflow visualization for efficient management. Implementing Scrumban allows us to harness the best of both worlds, maintaining a structured and collaborative approach throughout the project. This hybrid approach positions us for efficient execution and continuous improvement throughout the project lifecycle.
 
 <p align="center">
-  <img src="https://github.com/JohannaRangel/ProyectoFinal_YelpGoogleMaps/raw/main/assets/methodology.png" width="800" alt="Mapping">
+  <img src="https://github.com/JohannaRangel/ProyectoFinal_YelpGoogleMaps/raw/main/assets/methodology.png" width="800" alt="methodology">
 </p>
 
 ## Team Roles 
@@ -121,7 +121,7 @@ This combination of methodologies provides us with the agility to adapt to chang
 * Uriel Cerercero
 
 <p align="center">
-  <img src="https://github.com/JohannaRangel/ProyectoFinal_YelpGoogleMaps/raw/main/assets/roles2.png" width="800" alt="Mapping">
+  <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/roles2.jpg" width="400" alt="roles">
 </p>
 
 ## Implementation Plan
