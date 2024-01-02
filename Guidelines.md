@@ -1,16 +1,16 @@
 # Final Project - Yelp_GoogleMaps
 
 ## Data Dictionary[ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/docs/Data%20Dictionary(English).pdf)<br />
-In this section you will find a data dictionary with
+A structured document that provides a detailed description of the data elements used in a system or database, including their definitions, formats, and relationships.
 
 ## Disclaimer [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/docs/Disclaimer(English).pdf)<br />
-Definition.
+A statement intended to limit the legal or financial liability of a person or organization by clarifying the scope, accuracy, or purpose of information provided, often to protect against misunderstandings or potential risks.
 
 ## Overview [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/docs/Overview%20PF%20--_%20Students(English).pdf)<br />
-Explanation.
+A brief and general summary or description that provides a high-level understanding of a topic, project, or situation.
 
 ## Project Info YELP-GoogleMaps[ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/docs/PF_DS_Proyects_yelp-goople.md%20at%20FULL-TIME%20%C2%B7%20GitHub(English).pdf)
-Info.
+Specific information related to a project that involves the integration or collaboration between Yelp and Google Maps, possibly detailing goals, methods, and outcomes.
 
 ## Project Info General[ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/docs/PF_DS_Proyects_yelp-goople.md%20at%20FULL-TIME%20%C2%B7%20GitHub(English).pdf)
-Info.
+Broad information about a project, encompassing key details such as objectives, timelines, stakeholders, and any other relevant aspects that provide a comprehensive understanding of the project's scope and purpose.
