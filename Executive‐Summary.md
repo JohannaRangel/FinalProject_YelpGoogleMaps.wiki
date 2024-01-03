@@ -114,11 +114,11 @@ This combination of methodologies provides us with the agility to adapt to chang
 </p>
 
 ## Team Roles 
-* Francisco Rombini
-* Gabriel Verón
-* Gretel Sánchez
+* Francisco Rombini - Data Engineer / Data Analyst
+* Gabriel Verón - Data Engineer / Data Science
+* Gretel Sánchez - Machine Learning Engineer / Data Analyst
 * Johanna Rangel - Machine Learning Engineer / Data Analyst
-* Uriel Cerercero
+* Uriel Cerercero - Data Engineer / Data Science
 
 <p align="center">
   <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/roles2.jpg" width="400" alt="roles">
