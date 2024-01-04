@@ -192,10 +192,6 @@ Reduce reviews by 1 star on the Yelp platform.
 
 ## Stack Tecnologico:
 
-<p align="center">
-  <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/Stack.jpg" width="400" alt="stack">
-</p>
-
 - **Github:** Repository hosting, and project management.
 - **Seaborn & Matplotlib:** Visualization tools for EDA in **Python**.
 - **Pandas:** Data handling.
@@ -204,6 +200,9 @@ Reduce reviews by 1 star on the Yelp platform.
 - **Big Query:** Datawarehouse.
 - **DataFlow:** Pipelines & task automation.
 - **Looker:** Cloud visualization.
+<p align="center">
+  <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/Stack.png" width="700" alt="stack">
+</p>
 
 ## Implementation Plan
 
