@@ -17,5 +17,5 @@ After filtering categories related to the Beauty industry, we selected the _top 
 After obtaining the top 25 list of potential clients, we turned to the web to gather public information about the 15 businesses with the most reviews. After verifying websites, social media, financial information, and other data, we decided to select **Ulta Beauty** as the company to offer our data consulting services.
 
 <p align="center">
-  <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/target_audience.png" width="800" alt="target">
+  <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/target_audience.png" width="400" alt="target">
 </p>
