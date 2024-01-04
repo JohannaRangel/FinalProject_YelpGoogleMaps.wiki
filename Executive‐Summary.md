@@ -14,6 +14,8 @@ Employ data science, sentiment analysis, and machine learning techniques to anal
 
 • Predictive tools to anticipate and address potential problems before they affect the establishment's reputation.
 
+## Project Scope
+
 
 ## Impact Mapping
 The Impact Map aims to define desired outcomes, identify key people groups that will influence these outcomes, specify the required contributions from each actor to achieve objectives, and provide a clear vision of the expected impacts.
@@ -161,7 +163,7 @@ Improve satisfaction in stores that are below average satisfaction.
 * **Measurement Frequency:** Quarterly.
 
 
-## PLUS:
+### PLUS:
 
 ### 5.*Sector name*:
 
