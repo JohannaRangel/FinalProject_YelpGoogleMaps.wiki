@@ -1,19 +1,18 @@
-# Sentiment Analysis in Beauty Establishment Reviews
+# Sentiment Analysis in Ulta Beauty Reviews
 
 ## Target Audience:
-This project is tailored for owners and managers of beauty establishments, as well as industry professionals who are keen on enhancing the quality of their services and customer satisfaction.
+This project is aimed at owners and managers of the Ulta Beauty company interested in improving the quality of their services and customer satisfaction in the United States.
 
 ## Overall Objective:
-To employ data science techniques, sentiment analysis, and machine learning to analyze reviews of beauty establishments on Google Maps and Yelp. The goal is to provide valuable insights for enhancing service quality and customer satisfaction in the beauty industry.
+Employ data science, sentiment analysis, and machine learning techniques to analyze Ulta Beauty company reviews on Google Maps and Yelp. The goal is to provide valuable information to improve the quality of service and customer satisfaction.
 
 **Customer Benefits**
 
-• Identification of improvement areas based on customer reviews and feedback.
+• Identification of areas for improvement based on customer opinions and comments.
 
-• Enhanced understanding of customer perception regarding various beauty services.
+• Greater understanding of customer perception regarding various beauty services.
 
-• Predictive tools to anticipate and address potential issues before they impact the establishment's reputation.
-
+• Predictive tools to anticipate and address potential problems before they affect the establishment's reputation.
 
 
 ## Impact Mapping
@@ -22,7 +21,7 @@ The Impact Map aims to define desired outcomes, identify key people groups that 
 ### Goals
 
 **1. Improve Customer Satisfaction**
-* **Impact:** Increase customer satisfaction in beauty establishments.
+* **Impact:** Increase customer satisfaction in your beauty establishments and online stores.
 
 **2. Identify Areas for Improvement**
 
@@ -34,11 +33,11 @@ The Impact Map aims to define desired outcomes, identify key people groups that 
 
 ### Stakeholders
 
-**1. Owners and Managers of Beauty Establishments**
+**1. Ulta Beauty Owners and Managers**
 
 * **Roles:** Decision-makers focused on improving service quality and customer satisfaction.
 
-* **Interests:** Enhancing the overall customer experience and optimizing operational efficiency.
+* **Interests:** Enhancing the overall customer experience.
 
 **2. Marketing Professionals**
 
@@ -124,8 +123,9 @@ This combination of methodologies provides us with the agility to adapt to chang
   <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/roles2.jpg" width="400" alt="roles">
 </p>
 
-## Implementation Plan
+## Key Performance Indicators (KPIs)
 
+## Implementation Plan
 
 
 
