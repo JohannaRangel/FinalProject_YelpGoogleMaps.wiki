@@ -125,6 +125,45 @@ This combination of methodologies provides us with the agility to adapt to chang
 
 ## Key Performance Indicators (KPIs)
 
+1.	Number of reviews:
+Increase the review rate by 30 percentage points in the next quarter.
+•	Metric: number of reviews from the current quarter / number of reviews from the previous quarter.
+•	Goal: +30% in the next quarter.
+•	Measurement Frequency: Quarterly.
+
+2.	Customer Satisfaction Index (CSAT):
+Percentage of clients satisfied with the services.
+•	Metric: (Number of positive reviews / Total number of reviews) * 100.
+•	Goal: +10% in the next quarter.
+•	Measurement Frequency: Quarterly.
+
+3.	Client retention:
+Percentage of returning customers.
+•	Metric: (annual number of customers who commented more than once / total annual number of customers who commented.) * 100.
+•	Goal: +10% in the next year.
+•	Measurement Frequency: Annually.
+
+4.	Individual stores:
+Improve satisfaction in stores that are below average satisfaction.
+•	Metric: (rating of the premises/average rating of the premises * 100.
+•	Goal: +10% in the next Quarter.
+•	Measurement Frequency: Quarterly.
+
+### PLUS:
+
+5.	*Sector name*:
+Increase the number of clients in a sector, for the next quarter:
+•	Metric: Sector sales/total sales.
+•	Goal: +15% in the next quarter.
+•	Measurement Frequency: Quarterly.
+
+6.	Customer dissatisfaction with the service:
+Reduce reviews by 1 star on the Yelp platform.
+•	Metric: number of negative comments regarding the service/number of total comments regarding the service.
+•	Goal: 5% in the next quarter.
+•	Measurement Frequency: Quarterly.
+
+
 ## Implementation Plan
 
 
