@@ -171,7 +171,7 @@ Improve satisfaction in stores that are below average satisfaction.
 * **Measurement Frequency:** Quarterly.
 
 
-### PLUS:
+### Plus+:
 
 ### 5.*Sector name*:
 
@@ -190,9 +190,55 @@ Reduce reviews by 1 star on the Yelp platform.
 * **Goal:** 5% in the next quarter.
 * **Measurement Frequency:** Quarterly.
 
+## Stack Tecnologico:
+
+<p align="center">
+  <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/Stack.jpg" width="400" alt="stack">
+</p>
+
+- **Github:** Repository hosting, and project management.
+- **Seaborn & Matplotlib:** Visualization tools for EDA in **Python**.
+- **Pandas:** Data handling.
+- **Pyarrow:** Used for data extraction & and fast data manipulation. 
+- **Vertex AI:** Used to  automate, standardize, and manage ML on Google Cloud.
+- **Big Query:** Datawarehouse.
+- **DataFlow:** Pipelines & task automation.
+- **Looker:** Cloud visualization.
 
 ## Implementation Plan
 
+The development timeline for this project is set at 3 weeks. To achieve the established goals, objectives have been outlined across three sprints:
 
+### Sprint N°1:
+* Github repository
+* Project scope documentation
+* Work methodology
+* Project team - Roles and responsibilities
+* General schedule - Gantt chart
+* Exploratory Data Analysis (EDA) of the data
+* 6 KPIs (Key Performance Indicators)
+* Definition of the technological stack
 
+### Sprint N°2:
+* Complete ETL
+* Design of the ER Model
+* Implemented data structure (DW, DL, etc.). Services can be used.
+* Automated ETL pipeline
+* Pipelines for feeding the Data Warehouse (DW)
+* Automation
+* Documentation:
+  * Detailed ER diagram (tables, PK, FK, and data type)
+  * Data dictionary
+  * Workflow detailing technologies
+* Sample data analysis
+* MVP/ Proof of Concept of ML product or MVP/ Proof of Concept of Dashboard
 
+### Sprint N°3:
+* Design of Reports/Dashboards
+* KPIs Development
+* ML Models
+* Production-Ready ML Model
+* Documentation
+  * Model Selection, Feature Engineering
+  * Analysis Report
+* Project Video, to be voted on, and, if successful, presented at the final graduation.
