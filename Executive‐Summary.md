@@ -16,6 +16,14 @@ Employ data science, sentiment analysis, and machine learning techniques to anal
 
 ## Project Scope
 
+The project will focus on analyzing reviews collected from Google Maps and Yelp, with a specific emphasis on the beauty industry. The main purpose is to provide recommendations for actions and adjustments to enhance the services offered by Ulta Beauty.
+
+- **Temporal Scope:** Reviews collected over the past five years will be addressed. This temporal focus ensures that recommendations are based on current and relevant data, contributing to the implementation of meaningful improvements.
+
+- **Geographical Scope:** The analysis will be conducted nationwide in the United States, given the brand's extensive presence in this country. The objective is to examine various locations across the country, segmenting by sector, to identify potential areas for improvement in Ulta Beauty's services.
+
+With this temporal and geographical focus, we aim to offer Ulta Beauty strategic insights derived from the most recent reviews, thus enabling the implementation of specific and effective improvements in the quality of their services in the beauty industry.
+
 
 ## Impact Mapping
 The Impact Map aims to define desired outcomes, identify key people groups that will influence these outcomes, specify the required contributions from each actor to achieve objectives, and provide a clear vision of the expected impacts.
