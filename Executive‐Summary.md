@@ -190,7 +190,7 @@ Reduce reviews by 1 star on the Yelp platform.
 * **Goal:** 5% in the next quarter.
 * **Measurement Frequency:** Quarterly.
 
-## Stack Tecnologico:
+## Technological Stack
 
 - **Github:** Repository hosting, and project management.
 - **Seaborn & Matplotlib:** Visualization tools for EDA in **Python**.
@@ -208,31 +208,53 @@ Reduce reviews by 1 star on the Yelp platform.
 
 The development timeline for this project is set at 3 weeks. To achieve the established goals, objectives have been outlined across three sprints:
 
-### Sprint N°1:
-* Github repository
-* Project scope documentation
-* Work methodology
-* Project team - Roles and responsibilities
-* General schedule - Gantt chart
-* Exploratory Data Analysis (EDA) of the data
-* 6 KPIs (Key Performance Indicators)
-* Definition of the technological stack
+### Sprint 1: Project Launch
 
-### Sprint N°2:
+**Setting up the development environment and preparing tools. Preliminary data collection and analysis. Designing the system architecture and project planning.**
+
+During Sprint 1, the team will focus on the initial project setup. This includes configuring the development environment, installing and setting up key tools and technologies. Preliminary data collection and exploratory analysis will be conducted to understand the data quality and structure. The team will also dedicate time to training sessions, upskilling, and gaining proficiency in the specific tools and technologies required for the project. Additionally, the system architecture will be designed, defining databases, cloud infrastructure, and core components. Detailed project planning, resource allocation, and client goal review will also be integral to this sprint.
+
+**Tasks:**
+* Github Repository
+* Project Scope Documentation
+* Work Methodology
+* Project Team - Roles and Responsibilities
+* General Schedule - Gantt Chart
+* Exploratory Data Analysis (EDA) 
+* 6 KPIs (Key Performance Indicators)
+* Definition of the Technological Stack
+
+### Sprint 2: Data Ingest & Process
+
+**Developing and implementing data ingestion processes. Setting up pipelines for data processing from multiple sources.**
+
+In the first sprint, the team will concentrate on implementing data ingestion processes. Pipelines will be developed and configured to collect data from various sources, ensuring data quality and consistency. Data cleaning and transformation processes will also be a key part of this sprint, preparing the data for later stages of the project. Testing will be performed to validate the effectiveness of the implemented pipelines.
+
+**Exploratory data analysis and development of machine learning models for classification and prediction.**
+
+In the second sprint, the focus will be on conducting a more detailed exploratory analysis of the data. Relationships between variables will be explored, and significant patterns will be identified. Additionally, machine learning models will be developed to address specific classification or prediction tasks. The models will be trained and fine-tuned as necessary, and testing will be conducted to evaluate their performance. This sprint will culminate in an initial set of analytical results and machine learning models ready for the next phase.
+
+**Tasks:**
 * Complete ETL
-* Design of the ER Model
-* Implemented data structure (DW, DL, etc.). Services can be used.
-* Automated ETL pipeline
-* Pipelines for feeding the Data Warehouse (DW)
+* Design of the Relationship Entity Model
+* Implemented Data Structure (Data Warehouse, Data Lake, Schedules, Others). 
+* Automated ETL Pipeline
+* Pipelines for Feeding the Data Warehouse (DW)
 * Automation
 * Documentation:
-  * Detailed ER diagram (tables, PK, FK, and data type)
-  * Data dictionary
-  * Workflow detailing technologies
-* Sample data analysis
+  * Detailed ER Diagram 
+  * Data Dictionary
+  * Workflow Detailing Technologies
+* Sample Data Analysis
 * MVP/ Proof of Concept of ML product or MVP/ Proof of Concept of Dashboard
 
-### Sprint N°3:
+### Sprint 3: Data Analytics & ML
+
+**Presenting final results, demonstrating models, and reviewing with the client.**
+
+The third sprint will be the culmination of the project, with the presentation of the final results to the client. A detailed demonstration of the developed machine learning models will be conducted, and the analyses and conclusions derived from the project will be presented. A thorough review with the client will take place to ensure alignment with the initial project objectives, and final adjustments will be made as necessary.
+
+**Tasks:**
 * Design of Reports/Dashboards
 * KPIs Development
 * ML Models
