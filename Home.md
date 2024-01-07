@@ -6,7 +6,7 @@
 ![portada](https://github.com/JohannaRangel/ProyectoFinal_YelpGoogleMaps/raw/main/assets/portada.png)
 
 
-# Final Project - Yelp_GoogleMaps
+# Final Project - Henry Bootcamps Data Science 
 
 ## Guidelines [ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Guidelines)<br />
 In this section you will find essential links to all documentation that guided our project, including general guidelines, the overall repository for final projects, and the specific repository for our Yelp and Google Maps analysis. This encompasses everything from project specifications to the evaluation rubric that shaped our project journey.
