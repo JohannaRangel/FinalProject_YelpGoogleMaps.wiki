@@ -204,9 +204,15 @@ Reduce reviews by 1 star on the Yelp platform.
   <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/Stack.png" width="700" alt="stack">
 </p>
 
+## EDA
+
+![eda_google](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/G_eda.png)
+
+![eda_yelp](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/Y_eda.png)
+
 ## Implementation Plan
 
-The development timeline for this project is set at 3 weeks. To achieve the established goals, objectives have been outlined across three sprints:
+The development timeline for this project is set at 3 weeks. To achieve the established goals, objectives have been outlined across three sprints. [Check Gantt Chart](https://github.com/users/JohannaRangel/projects/5/views/1)
 
 ### Sprint 1: Project Launch
 
