@@ -1,4 +1,4 @@
-# Sentiment Analysis on Google and Yelp Reviews for Ulta Beauty
+# Sentiment Analysis on Google Maps and Yelp Reviews for Ulta Beauty
 
 ## Target Audience:
 This project is aimed at owners and managers of the Ulta Beauty company interested in improving the quality of their services and customer satisfaction in the United States.
