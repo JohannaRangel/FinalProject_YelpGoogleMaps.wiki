@@ -1,4 +1,4 @@
-# Sprint 1: Data Ingest & Process
+# Sprint 1: Project Launch
 
 ## Industry Selection
 
@@ -19,3 +19,5 @@ After obtaining the top 25 list of potential clients, we turned to the web to ga
 <p align="center">
   <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/target_audience.png" width="400" alt="target">
 </p>
+
+# Sprint 2: Data Ingest & Process
