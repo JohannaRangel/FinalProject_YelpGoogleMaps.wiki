@@ -50,6 +50,25 @@ Additionally, a dashboard will be created to validate data and the connection wi
 
 Regarding the Machine Learning products, models will be implemented in the cloud, and test versions with reduced datasets will be created and it is planned for the next sprint to deploy them with streamlit.<br /> 
 
+## Architecture and Pipeline in Google Cloud Platform
+
+The selected cloud platform for developing our project was Google Cloud Platform (GCP), and we made this choice based on the following reasons:
+
+* **Previous Experience and Knowledge**
+We opted for Google Cloud Platform (GCP) due to our familiarity and previous experience with it, gained through free workshops received during the Henry Bootcamp by some of its alumni. This initial exposure provided us with valuable insights into the effectiveness and versatility of the platform.
+
+* **Market Demand**
+The decision to choose this platform not only aligns with our current needs but also strategically positions us to meet the demands of the job market, where expertise in GCP is highly valued.
+
+* **Integration with Google Tools**
+The seamless integration of GCP with other Google tools, such as Looker, was a decisive factor. This capability enables us to create interactive dashboards that update in real-time, enhancing agility and facilitating data-driven decision-making.
+
+* **Ease of Use and Broad Functionality**
+GCP stood out for its intuitive interface and extensive range of features. Ease of use translates to a smoother learning curve for our team, while the breadth of functionality provides the flexibility needed to address various aspects of our project.
+
+* **Free Tier with No Time Limit**
+The GCP free tier option, without time restrictions, provides us with a development environment without initial financial concerns. This allows us to explore and develop our project effectively, without the pressure of significant costs in the initial stages.
+
 <p align="center">
   <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/GCP.drawio.png" width="800" alt="platform">
 </p>
