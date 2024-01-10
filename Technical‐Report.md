@@ -87,6 +87,33 @@ The GCP free tier option, without time restrictions, provides us with a developm
 [:arrow_up: **GO TO INDEX**](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report#index)
 
 ***
+# Sprint 3: Data Analysis and Machine Learning
+
+In the third sprint, which marks the culmination of the project, the presentation of the final results will take place. This sprint will focus on the following key activities:
+
+Presentation of Final Results:
+A comprehensive presentation of the final results obtained during the project will be conducted, highlighting the most significant findings and conclusions derived from the data analysis and the use of machine learning models.
+
+Detailed Demonstration of Machine Learning Models:
+A detailed demonstration of the machine learning models developed during the previous sprints will be carried out. This will include explanations of the methodology, training, and performance of the models.
+
+Project Analysis and Conclusions:
+Detailed analyses and conclusions obtained throughout the project will be presented and discussed. This may include identified trends, relevant patterns, and any valuable insights derived from data exploration and the application of machine learning models.
+
+Comprehensive Review with the Client:
+A thorough review with the client will be conducted to ensure alignment of the results obtained with the initial objectives of the project. During this review, potential final adjustments will be discussed, and any client questions or concerns will be addressed.
+
+Final Adjustments and Project Closure:
+Final adjustments will be made based on client feedback and any aspects identified during the final presentation. The project will be formally closed, and the obtained results will be delivered to the client.
+
+This sprint represents the final phase of the project, where the results obtained will be comprehensively presented, and client satisfaction will be ensured before the formal closure of the project.
+
+
+
+
+
+
+
 
 
 
