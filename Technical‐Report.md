@@ -108,7 +108,11 @@ Final adjustments will be made based on client feedback and any aspects identifi
 
 This sprint represents the final phase of the project, where the results obtained will be comprehensively presented, and client satisfaction will be ensured before the formal closure of the project.
 
+<br /> 
 
+[:arrow_up: **GO TO INDEX**](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report#index) 
+
+***
 
 
 
