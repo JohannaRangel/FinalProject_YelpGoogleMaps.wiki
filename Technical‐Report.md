@@ -38,7 +38,7 @@ After obtaining the top 25 list of potential clients, we turned to the web to ga
 By having Ulta Beauty selected, the "business and reviews" data was joined to consolidate the data in a single file and have an overview only with the columns that in principle we would be left to work with, see files: [Y_ulta_beauty.csv](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/datasets/csv/Y_ulta_beauty.csv), [G_ulta_beauty.csv](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/datasets/csv/G_ulta_beauty.csv). While the file [estados-abreviaturas.csv](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/datasets/csv/estados-abreviaturas.csv), we use it to normalize the names of the states.<br />
 <br /> 
 
-[:arrow_up: **GO TO INDEX**](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report/_edit#index) 
+[:arrow_up: **GO TO INDEX**](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report#index) 
 
 ***
 
@@ -54,7 +54,7 @@ Regarding the Machine Learning products, models will be implemented in the cloud
   <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/GCP.drawio.png" width="800" alt="platform">
 </p>
 
-[:arrow_up: **GO TO INDEX**](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report/_edit#index)
+[:arrow_up: **GO TO INDEX**](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report#index)
 
 ***
 
