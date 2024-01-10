@@ -12,7 +12,7 @@ In a simulated work environment, our challenge lies in effective collaboration, 
 * Produce tangible and intangible deliverables reflecting progress and the achievement of specific objectives throughout the development.
 
 ## Index
-[Sprint 1: Project Launch](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report/_edit#sprint-1-project-launch)<br /> 
+[Sprint 1: Project Launch](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report#sprint-1-project-launch)<br /> 
 [Sprint 2: Data Ingest & Process](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report#sprint-2-data-ingest--process)
 <br /> 
 ***
@@ -44,12 +44,15 @@ By having Ulta Beauty selected, the "business and reviews" data was joined to co
 
 # Sprint 2: Data Ingest & Process
 
-In this stage of the project, we will focus on constructing the infrastructure that will underpin our data analysis, using pipelines to execute the ETL process. Our objective is to implement a robust architecture that ensures batch and incremental data loads, leveraging cloud services tools. To achieve this, it will be crucial to employ these technologies to maximize their capacity and efficiency.
+In this stage of the project, we will focus on constructing the infrastructure that will underpin our data analysis, using pipelines to execute the ETL process. Our objective is to implement a robust architecture that ensures batch and incremental data loads, leveraging cloud services tools GCP. To achieve this, it will be crucial to employ these technologies to maximize their capacity and efficiency.
 
 Additionally, a dashboard will be created to validate data and the connection with the Data Warehouse (DW). A simplified version of the final dashboard will be delivered in a template, incorporating some of the preliminary visualizations.
 
-Regarding the Machine Learning products, models will be implemented in the cloud, and test versions with reduced datasets will be created.<br /> 
+Regarding the Machine Learning products, models will be implemented in the cloud, and test versions with reduced datasets will be created and it is planned for the next sprint to deploy them with streamlit.<br /> 
 
+<p align="center">
+  <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/GCP.drawio.png" width="800" alt="platform">
+</p>
 
 [:arrow_up: **GO TO INDEX**](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report/_edit#index)
 
