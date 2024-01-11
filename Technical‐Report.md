@@ -77,8 +77,8 @@ The seamless integration of GCP with other Google tools, such as Looker, was a d
 * **Ease of Use and Broad Functionality:**
 GCP stood out for its intuitive interface and extensive range of features. Ease of use translates to a smoother learning curve for our team, while the breadth of functionality provides the flexibility needed to address various aspects of our project.
 
-* **Free Tier with No Time Limit:**
-The GCP free tier option, without time restrictions, provides us with a development environment without initial financial concerns. This allows us to explore and develop our project effectively, without the pressure of significant costs in the initial stages.
+* **Free Tier:**
+The GCP free tier option provides us with a development environment without initial financial concerns. This allows us to explore and develop our project effectively, without the pressure of significant costs in the initial stages.
 
 <p align="center">
   <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/GCP.drawio.png" width="800" alt="platform">
