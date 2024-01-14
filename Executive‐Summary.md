@@ -14,6 +14,18 @@ Employ data science, sentiment analysis, and machine learning techniques to anal
 
 • Predictive tools to anticipate and address potential problems before they affect the establishment's reputation.
 
+## Index
+[Project Scope](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary#project-scope)<br />
+[Impact Mapping](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary#impact-mapping)<br />
+[Methodology](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary#methodology)<br />
+[Team Roles](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary#team-roles)<br />
+[Key Performance Indicators (KPIs)](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary#key-performance-indicators-kpis)<br />
+[Technological Stack](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary#technological-stack)<br />
+[Exploratory Data Analysis](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary#eda)<br />
+[Implementation Plan](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary#implementation-plan)<br />
+<br />
+***
+
 ## Project Scope
 
 The project will focus on analyzing reviews collected from Google Maps and Yelp, with a specific emphasis on the beauty industry. The main purpose is to provide recommendations for actions and adjustments to enhance the services offered by Ulta Beauty.
@@ -23,7 +35,12 @@ The project will focus on analyzing reviews collected from Google Maps and Yelp,
 - **Geographical Scope:** The analysis will be conducted nationwide in the United States, given the brand's extensive presence in this country. The objective is to examine various locations across the country, segmenting by sector, to identify potential areas for improvement in Ulta Beauty's services.
 
 With this temporal and geographical focus, we aim to offer Ulta Beauty strategic insights derived from the most recent reviews, thus enabling the implementation of specific and effective improvements in the quality of their services in the beauty industry.
+<br />
 
+[:arrow_up: **GO TO INDEX**](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary#index)
+
+
+***
 
 ## Impact Mapping
 The Impact Map aims to define desired outcomes, identify key people groups that will influence these outcomes, specify the required contributions from each actor to achieve objectives, and provide a clear vision of the expected impacts.
@@ -100,7 +117,12 @@ The Impact Map aims to define desired outcomes, identify key people groups that 
 * **Objective:** Clear and comprehensible documentation of the machine learning model and sentiment analysis process.
 
 ![mapping](https://github.com/JohannaRangel/ProyectoFinal_YelpGoogleMaps/raw/main/assets/Impact%20Mapping.png)
+<br />
 
+[:arrow_up: **GO TO INDEX**](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary#index)
+
+
+***
 ## Methodology
 To effectively address our sentiment analysis project in the beauty industry, we have chosen a combination of agile methodologies: Scrum, Kanban, and CRISP-DM (Cross-Industry Standard Process for Data Mining).
 
@@ -121,7 +143,12 @@ This combination of methodologies provides us with the agility to adapt to chang
 <p align="center">
   <img src="https://github.com/JohannaRangel/ProyectoFinal_YelpGoogleMaps/raw/main/assets/methodology.png" width="800" alt="methodology">
 </p>
+<br />
 
+[:arrow_up: **GO TO INDEX**](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary#index)
+
+
+***
 ## Team Roles 
 * Francisco Rombini - Data Engineer / Data Analyst
 * Gabriel Verón - Data Engineer / Data Science
@@ -132,7 +159,12 @@ This combination of methodologies provides us with the agility to adapt to chang
 <p align="center">
   <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/roles2.jpg" width="400" alt="roles">
 </p>
+<br />
 
+[:arrow_up: **GO TO INDEX**](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary#index)
+
+
+***
 ## Key Performance Indicators (KPIs)
 
 ### 1.Number of reviews:
@@ -189,7 +221,12 @@ Reduce reviews by 1 star on the Yelp platform.
 * **Metric:** number of negative comments regarding the service/number of total comments regarding the service.
 * **Goal:** 5% in the next quarter.
 * **Measurement Frequency:** Quarterly.
+<br />
 
+[:arrow_up: **GO TO INDEX**](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary#index)
+
+
+***
 ## Technological Stack
 
 - **Github:** Repository hosting, and project management.
@@ -203,13 +240,23 @@ Reduce reviews by 1 star on the Yelp platform.
 <p align="center">
   <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/Stack.png" width="700" alt="stack">
 </p>
+<br />
 
+[:arrow_up: **GO TO INDEX**](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary#index)
+
+
+***
 ## EDA
 
 ![eda_google](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/G_eda.png)
 
 ![eda_yelp](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/Y_eda.png)
+<br />
 
+[:arrow_up: **GO TO INDEX**](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary#index)
+
+
+***
 ## Implementation Plan
 
 The development timeline for this project is set at 3 weeks. To achieve the established goals, objectives have been outlined across three sprints. [Check Gantt Chart](https://github.com/users/JohannaRangel/projects/5/views/1)
@@ -269,3 +316,9 @@ The third sprint will be the culmination of the project, with the presentation o
   * Model Selection, Feature Engineering
   * Analysis Report
 * Project Video, to be voted on, and, if successful, presented at the final graduation.
+<br />
+
+[:arrow_up: **GO TO INDEX**](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary#index)
+
+
+***
