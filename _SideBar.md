@@ -10,5 +10,5 @@
 ---
 # [Conclusions & Acknowledgments](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Conclusions%E2%80%90Acknowledgments)
 ---
-# [README](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/README.md)
+# [Readme](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/README.md)
 ---
