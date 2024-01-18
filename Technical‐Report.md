@@ -63,22 +63,15 @@ On Cloud:
 
 ## Architecture and Pipeline in Google Cloud Platform
 
-The selected cloud platform for developing our project was Google Cloud Platform (GCP), and we made this choice based on the following reasons:
+The cloud platform selected to develop our project was Google Cloud Platform (GCP), and we made this choice for the following reasons:
 
-* **Previous Experience and Knowledge:**
-We opted for Google Cloud Platform (GCP) due to our familiarity and previous experience with it, gained through free workshops received during the Henry Bootcamp by some of its alumni. This initial exposure provided us with valuable insights into the effectiveness and versatility of the platform.
+* **Slight familiarity with some services:** During the Henry Bootcamp some graduates kindly taught free GCP workshops based on their capstone project experiences. This initial exposure provided us with valuable information about the effectiveness and versatility of the platform.
 
-* **Market Demand:**
-The decision to choose this platform not only aligns with our current needs but also strategically positions us to meet the demands of the job market, where expertise in GCP is highly valued.
+* **Market Demand:** The decision to choose this platform not only aligns with our current needs but also strategically positions us to meet the demands of the labor market, where GCP experience is highly valued.
 
-* **Integration with Google Tools:**
-The seamless integration of GCP with other Google tools, such as Looker, was a decisive factor. This capability enables us to create interactive dashboards that update in real-time, enhancing agility and facilitating data-driven decision-making.
+* **Ease of use and extensive functionality:** GCP stood out for its intuitive interface and wide range of functions. The ease of use means a smoother learning curve for our team, while the breadth of functionality provides the flexibility to address various aspects of our project.
 
-* **Ease of Use and Broad Functionality:**
-GCP stood out for its intuitive interface and extensive range of features. Ease of use translates to a smoother learning curve for our team, while the breadth of functionality provides the flexibility needed to address various aspects of our project.
-
-* **Free Tier:**
-The GCP free tier option provides us with a development environment without initial financial concerns. This allows us to explore and develop our project effectively, without the pressure of significant costs in the initial stages.
+* **Free Tier:** Google Cloud Platform offers free tier services and products ($300 in free credits). This allows us to explore and develop our project effectively, without the pressure of significant costs in the initial stages.
 
 <p align="center">
   <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/GCP.drawio.png" width="800" alt="platform">
