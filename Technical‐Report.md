@@ -75,7 +75,7 @@ The cloud platform selected to develop our project was Google Cloud Platform (GC
 * **Free Tier:** Google Cloud Platform offers free tier services and products ($300 in free credits). This allows us to explore and develop our project effectively, without the pressure of significant costs in the initial stages.
 
 <p align="center">
-  <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/GCP.drawio.png" width="1000" alt="platform">
+  <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/GCP.png" width="800" alt="platform">
 </p>
 
 [:arrow_up: **GO TO INDEX**](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report#index)
