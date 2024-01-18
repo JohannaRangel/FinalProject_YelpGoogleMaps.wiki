@@ -85,7 +85,7 @@ The cloud platform selected to develop our project was Google Cloud Platform (GC
 
 In the third sprint, which marks the culmination of the project, the final results will be presented. Technically, the sprint will focus on the following key activities:
 
-## Development of machine learning models
+## Building and Training Machine Learning Models
 <details>
  
   **<summary>Sentiment Analysis</summary>**  
@@ -139,17 +139,7 @@ The implementation of the topic detection model using LDA provides a valuable to
 
 </details>
 
-<details>
- 
-  **<summary>Creation of a Dashboard & Key Performance Indicators</summary>**  
-<div id='id2' /> 
-
-
-<br />
-
-[Up](#id2)
-
-</details>
+## Development of a Dashboard with Key Performance Indicators
 
 <br /> 
 
