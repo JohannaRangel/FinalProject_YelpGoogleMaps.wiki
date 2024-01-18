@@ -13,7 +13,8 @@ In a simulated work environment, our challenge lies in effective collaboration, 
 
 ## Index
 [Sprint 1: Project Launch](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report#sprint-1-project-launch)<br /> 
-[Sprint 2: Data Ingest & Process](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report#sprint-2-data-ingest--process)
+[Sprint 2: Data Ingest & Process](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report#sprint-2-data-ingest--process)<br /> 
+[Sprint 3: Data Analysis and Machine Learning](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report#sprint-3-data-analysis-and-machine-learning)
 <br /> 
 ***
 
