@@ -82,24 +82,73 @@ The cloud platform selected to develop our project was Google Cloud Platform (GC
 ***
 # Sprint 3: Data Analysis and Machine Learning
 
-In the third sprint, which marks the culmination of the project, the presentation of the final results will take place. This sprint will focus on the following key activities:
+In the third sprint, which marks the culmination of the project, the final results will be presented. Technically, the sprint will focus on the following key activities:
 
-Presentation of Final Results:
-A comprehensive presentation of the final results obtained during the project will be conducted, highlighting the most significant findings and conclusions derived from the data analysis and the use of machine learning models.
+## Development of machine learning models
+<details>
+ 
+  **<summary>Sentiment Analysis</summary>**  
+<div id='id0' /> 
 
-Detailed Demonstration of Machine Learning Models:
-A detailed demonstration of the machine learning models developed during the previous sprints will be carried out. This will include explanations of the methodology, training, and performance of the models.
 
-Project Analysis and Conclusions:
-Detailed analyses and conclusions obtained throughout the project will be presented and discussed. This may include identified trends, relevant patterns, and any valuable insights derived from data exploration and the application of machine learning models.
+5555
+<br />
 
-Comprehensive Review with the Client:
-A thorough review with the client will be conducted to ensure alignment of the results obtained with the initial objectives of the project. During this review, potential final adjustments will be discussed, and any client questions or concerns will be addressed.
+[Up](#id0)
 
-Final Adjustments and Project Closure:
-Final adjustments will be made based on client feedback and any aspects identified during the final presentation. The project will be formally closed, and the obtained results will be delivered to the client.
+</details>
 
-This sprint represents the final phase of the project, where the results obtained will be comprehensively presented, and client satisfaction will be ensured before the formal closure of the project.
+
+<details>
+ 
+  **<summary>Topic Detection Model for Beauty Reviews</summary>**  
+<div id='id1' /> 
+As machine learning engineers, the implementation of a topic detection model for beauty reviews is a crucial component in the analysis and understanding of textual data. Below, we provide a detailed analysis of the model used and critical aspects of its implementation:
+
+### 1. Model Selection: Latent Dirichlet Allocation (LDA)
+   - **Reasons for Selection:** We opted for the Latent Dirichlet Allocation (LDA) model due to its effectiveness in identifying latent topics in extensive and diverse textual datasets, such as beauty reviews. LDA is particularly suitable for revealing underlying patterns in unlabeled data.
+
+### 2. Tools and Libraries:
+   - **Scikit-Learn and NLTK:** We utilized Scikit-Learn to implement text vectorization with CountVectorizer and the application of LDA. NLTK was employed for stopwords removal and tokenization.
+   - **Streamlit:** Integrated to create an interactive user interface, enabling dynamic filtering and visualization of results.
+   - **Matplotlib and Seaborn:** Used for generating bar plots that visualize the model results.
+
+### 3. Text Preprocessing:
+   - **Lemmatization and Stopwords Removal:** A comprehensive preprocessing of the text was performed, including lemmatization and removal of stopwords. This ensures a more consistent and meaningful representation of words in the corpus.
+
+### 4. Workflow:
+   - **Data Loading and Filtering:** The beauty reviews dataset is loaded, and interactive options are provided to filter data based on specific criteria (e.g., year, city, etc.).
+   - **Vectorization with CountVectorizer:** Processed reviews are converted into a term-document matrix using CountVectorizer.
+   - **Application of LDA:** LDA is applied to identify topics in reviews, assigning keywords to each topic.
+   - **Visualization with WordClouds and Bar Plots:** Word clouds are generated to visualize the most frequent words in each topic. Additionally, bar plots highlight the key words and their weights in each identified topic.
+
+### 5. Interpretation and Enhancements:
+   - **Results Interpretation:** A detailed interpretation of results is provided, focusing on keywords and the distribution of topics.
+   - **Possible Enhancements:** Areas for possible improvements are identified, such as exploring more advanced models, adjusting model parameters, and applying additional techniques for analysis refinement.
+
+### 6. Continuous Integration and Future Applications:
+   - **Deployment with Streamlit:** The integration of Streamlit enables interactive deployment, facilitating continuous exploration of results.
+   - **Dynamic Analysis:** Continuous integration of the model is encouraged to analyze new reviews and maintain an updated understanding of evolving topics.
+
+### Conclusion:
+The implementation of the topic detection model using LDA provides a valuable tool to explore and understand discussions in beauty reviews. The combination of natural language processing techniques, attractive visualizations, and interactive tools contributes to a thorough and accessible analysis. This approach effectively supports the extraction of meaningful information, offering a detailed perspective on predominant topics in reviews and paving the way for future iterations and improvements in text analysis.
+<br />
+
+[Up](#id1)
+
+</details>
+
+<details>
+ 
+  **<summary>Creation of a Dashboard & Key Performance Indicators</summary>**  
+<div id='id2' /> 
+
+
+<br />
+
+[Up](#id2)
+
+</details>
 
 <br /> 
 
