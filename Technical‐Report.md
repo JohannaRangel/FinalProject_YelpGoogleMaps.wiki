@@ -130,7 +130,7 @@ _**Validation Metrics**_
 The implemented sentiment analysis model provides a solid foundation for understanding user perceptions of Ulta Beauty. Its selection, combined with a structured workflow, represents a crucial step towards extracting meaningful information from reviews. The ability to enhance and adapt the model supports future iterations to ensure its continued effectiveness in sentiment analysis in this specific domain.
 <br />
 
-[Up](#id0)
+[Up](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report#1-choice-of-pretrained-model)
 
 </details>
 
@@ -170,8 +170,7 @@ As machine learning engineers, the implementation of a topic detection model for
 The implementation of the topic detection model using LDA provides a valuable tool to explore and understand discussions in beauty reviews. The combination of natural language processing techniques, attractive visualizations, and interactive tools contributes to a thorough and accessible analysis. This approach effectively supports the extraction of meaningful information, offering a detailed perspective on predominant topics in reviews and paving the way for future iterations and improvements in text analysis.
 <br />
 
-[Up](#id1)
-
+[Up](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report#1-model-selection-latent-dirichlet-allocation-lda)
 </details>
 
 ## Development of a Dashboard with Key Performance Indicators
