@@ -173,7 +173,27 @@ The implementation of the topic detection model using LDA provides a valuable to
 [Up](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report#1-model-selection-latent-dirichlet-allocation-lda)
 </details>
 
-## Development of a Dashboard with Key Performance Indicators
+
+<details>
+ 
+  **<summary>Development of a Dashboard with Key Performance Indicators</summary>**  
+<div id='id2' /> 
+In this project, our team used Power BI as the main tool for data visualization and analysis. We established a import direct connection with Google BigQuery for the efficient import of relevant datasets.
+
+The DAX (Data Analysis Expressions) measures in Power BI played a crucial role in creating custom calculations and metrics. These measures allowed us to perform more advanced and tailored analyses on the imported data, offering significant flexibility in presenting key information.
+
+We designed the import process from Google BigQuery to optimize efficiency and speed, ensuring real-time data updates on the dashboard. This ensures that decisions are based on up-to-date and accurate information.
+
+The creation of the dashboard focused on providing an intuitive visual interface for end-users. We utilized various graphical visualizations, such as charts and maps, to effectively represent insights derived from the data.
+
+Furthermore, we implemented specific Key Performance Indicators (KPIs) to measure performance and the achievement of key objectives. These indicators provide a quick and clear overview of the current status, enabling users to assess performance effectively.
+
+In summary, the collaborative efforts of our team using Power BI, DAX measures, and the direct connection with Google BigQuery facilitated the creation of an interactive and efficient dashboard. We delivered a powerful tool to users for making informed decisions based on real-time data.
+
+<br />
+
+[Up](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report#1-model-selection-latent-dirichlet-allocation-lda)
+</details>
 
 <br /> 
 
