@@ -178,7 +178,7 @@ The implementation of the topic detection model using LDA provides a valuable to
  
   **<summary>Development of a Dashboard with Key Performance Indicators</summary>**  
 <div id='id2' /> 
-In this project, our team used Power BI as the main tool for data visualization and analysis. We established a import direct connection with Google BigQuery for the efficient import of relevant datasets.
+In this project, our team used ### Power BI as the main tool for data visualization and analysis. We established a import direct connection with Google BigQuery for the efficient import of relevant datasets.
 
 The DAX (Data Analysis Expressions) measures in Power BI played a crucial role in creating custom calculations and metrics. These measures allowed us to perform more advanced and tailored analyses on the imported data, offering significant flexibility in presenting key information.
 
