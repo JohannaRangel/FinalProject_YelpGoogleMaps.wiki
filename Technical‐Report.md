@@ -88,11 +88,30 @@ In the third sprint, which marks the culmination of the project, the final resul
 ## Building and Training Machine Learning Models
 <details>
  
-  **<summary>Sentiment Analysis</summary>**  
+  **<summary>Sentiment Analysis Model for Ulta Beauty</summary>**  
 <div id='id0' /> 
+In this project, we have employed a pretrained transformer-based model from the Hugging Face model hub. Below, I detail key aspects regarding the choice and application of this model:
 
+### 1. Choice of Pretrained Model:
+   - Transformers and Hugging Face: Transformer-based models have demonstrated excellent results in natural language processing tasks, such as sentiment analysis. Hugging Face provides a robust and diverse library of pretrained models, making it easy to select one that suits our specific needs.
 
-5555
+### 2. Model Used:
+   - Transformer Model for Sentiment Analysis: A pretrained model specialized in sentiment analysis was selected. These models learn contextual representations of words and sequences, better capturing the complexity of expressions in the text.
+
+### 3. Libraries and Tools:
+   - Data Processing Libraries: Pandas played a crucial role in efficiently handling data, allowing the loading and merging of Yelp and Google datasets.
+   - transformers and torch: The transformers library facilitated obtaining and loading the pretrained model. Integration with PyTorch (torch) enabled deep learning operations, ensuring effective application of the model.
+
+### 4. Workflow:
+   - Data Loading and Preprocessing: An initial phase of data loading and preprocessing was implemented to ensure the validity of text reviews before applying the model.
+   - Application of Sentiment Analysis Model: The pretrained model was used to assess the sentiment of each review, assigning corresponding labels.
+   - Results Storage: The dataset was updated with generated sentiment labels and saved to a new table in BigQuery.
+
+### 5. Performance and Future Improvements:
+   - Performance Evaluation: We did not conduct the model evaluation ourselves as it is a pretrained model; however, as part of our research, we analyzed the published metrics which are shared in the following link: [Performance Metrics](link_to_metrics).
+   - Possible Improvements: Areas for possible improvements were identified, such as fine-tuning the model in the specific context of Ulta Beauty and considering advanced techniques for handling imbalances in sentiment classes.
+
+### Conclusion: The implemented sentiment analysis model provides a solid foundation for understanding user perceptions of Ulta Beauty. Its selection, combined with a structured workflow, represents a crucial step towards extracting meaningful information from reviews. The ability to enhance and adapt the model supports future iterations to ensure its continued effectiveness in sentiment analysis in this specific domain.
 <br />
 
 [Up](#id0)
