@@ -128,6 +128,9 @@ _**Validation Metrics**_
 
 ### Conclusion: 
 The implemented sentiment analysis model provides a solid foundation for understanding user perceptions of Ulta Beauty. Its selection, combined with a structured workflow, represents a crucial step towards extracting meaningful information from reviews. The ability to enhance and adapt the model supports future iterations to ensure its continued effectiveness in sentiment analysis in this specific domain.
+<p align="center">
+  <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/app_sentimiento.png" width="800" alt="platform">
+</p>
 <br />
 
 [Up](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report#1-choice-of-pretrained-model)
@@ -168,6 +171,11 @@ As machine learning engineers, the implementation of a topic detection model for
 
 ### Conclusion:
 The implementation of the topic detection model using LDA provides a valuable tool to explore and understand discussions in beauty reviews. The combination of natural language processing techniques, attractive visualizations, and interactive tools contributes to a thorough and accessible analysis. This approach effectively supports the extraction of meaningful information, offering a detailed perspective on predominant topics in reviews and paving the way for future iterations and improvements in text analysis.
+
+<p align="center">
+  <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/app_topic.png" width="800" alt="platform">
+</p>
+
 <br />
 
 [Up](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report#1-model-selection-latent-dirichlet-allocation-lda)
@@ -178,7 +186,7 @@ The implementation of the topic detection model using LDA provides a valuable to
  
   **<summary>Development of a Dashboard with Key Performance Indicators</summary>**  
 <div id='id2' /> 
-In this project, our team used ### Power BI as the main tool for data visualization and analysis. We established a import direct connection with Google BigQuery for the efficient import of relevant datasets.
+In this project, our team used Power BI as the main tool for data visualization and analysis. We established a import direct connection with Google BigQuery for the efficient import of relevant datasets.
 
 The DAX (Data Analysis Expressions) measures in Power BI played a crucial role in creating custom calculations and metrics. These measures allowed us to perform more advanced and tailored analyses on the imported data, offering significant flexibility in presenting key information.
 
@@ -192,7 +200,9 @@ In summary, the collaborative efforts of our team using Power BI, DAX measures, 
 
 <br />
 
-[Up](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Technical%E2%80%90Report#1-model-selection-latent-dirichlet-allocation-lda)
+<p align="center">
+  <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/app_dashboard.png" width="800" alt="platform">
+</p>
 </details>
 
 <br /> 
