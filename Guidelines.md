@@ -15,3 +15,6 @@ A brief and general summary or description that provides a high-level understand
 ## Data Dictionary[ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/docs/Data%20Dictionary(English).pdf)<br />
 A structured document that provides a detailed description of the data elements used in a system or database, including their definitions, formats, and relationships.
 
+## Data Dictionary Final Tables[ :page_facing_up: ](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/docs/Data_Dictionary_Final(ENG).pdf)<br />
+A structured document that provides a detailed description of the data elements used in a system or database, including their definitions, formats, and relationships.
+
