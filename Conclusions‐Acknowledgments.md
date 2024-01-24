@@ -12,7 +12,13 @@ HERE Conclusions‐Acknowledgments
 ---
 ## <img src="https://avatars.githubusercontent.com/u/120042696?v=4" width=115><br>Gretel Sánchez 
 
-HERE Conclusions‐Acknowledgments
+Review analysis is a highly valuable tool for companies as it provides a detailed insight into the preferences and grievances of their customers. In this project, we have taken on the task of examining these opinions to understand what pleases and displeases consumers.
+
+Throughout this project, we have recognized the importance of presenting results in the utility of our conclusions. No matter how valuable the insights gained, their effectiveness is linked to our ability to communicate and convey those findings clearly and effectively.
+
+Facing the challenge of analyzing and understanding the complexities of reviews has allowed me to gain significant personal learning in both my technical skills and soft skills to collaborate in a team and achieve a common goal. It also made me realize that there is much more for me to learn in the exciting world of data, and I am eager to take on new challenges.
+
+Last but not least, the success achieved in this project has been a direct result of teamwork. Collaboration has been essential in overcoming these challenges. I want to express my gratitude to everyone who collaborated on this project for their enthusiasm, for never giving up, and always being willing to help others.
 
 <br />[![github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KGSanchezM/) [![Linkdin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karensanchezmijangos/) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gret2701@gmail.com)<br />
 ---
