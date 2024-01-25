@@ -167,20 +167,20 @@ This combination of methodologies provides us with the agility to adapt to chang
 ***
 ## Key Performance Indicators (KPIs)
 
-### 1.Number of reviews:
-
-Increase the review rate by 30 percentage points in the next quarter.
-
-* **Metric:** number of reviews from the current quarter / number of reviews from the previous quarter.
-* **Goal:** +30% in the next quarter.
-* **Measurement Frequency:** Quarterly.
-
-
-### 2.Customer Satisfaction Index (CSAT):
+### 1.Customer Satisfaction Index (CSAT)::
 
 Percentage of clients satisfied with the services.
 
 * **Metric:** (Number of positive reviews / Total number of reviews) * 100.
+* **Goal:** +10% in the next year.
+* **Measurement Frequency:** Annually.
+
+
+### 2.Number of reviews:
+
+Percentage of clients leaving a review.
+
+* **Metric:** (number of reviews from the current quarter / number of reviews from the previous quarter) * 100.
 * **Goal:** +10% in the next quarter.
 * **Measurement Frequency:** Quarterly.
 
@@ -199,28 +199,20 @@ Percentage of returning customers.
 Improve satisfaction in stores that are below average satisfaction.
 
 * **Metric:** (rating of the premises/average rating of the premises * 100.
-* **Goal:** +10% in the next Quarter.
+* **Goal:** +20% in the next Quarter.
 * **Measurement Frequency:** Quarterly.
 
 
 ### Plus+:
 
-### 5.*Sector name*:
 
-Increase the number of clients in a sector, for the next quarter:
+### 5.Customer dissatisfaction with the service:
 
-* **Metric:** Sector sales/total sales.
-* **Goal:** +15% in the next quarter.
-* **Measurement Frequency:** Quarterly.
+Reduce 1-star reviews.
 
-
-### 6.Customer dissatisfaction with the service:
-
-Reduce reviews by 1 star on the Yelp platform.
-
-* **Metric:** number of negative comments regarding the service/number of total comments regarding the service.
-* **Goal:** 5% in the next quarter.
-* **Measurement Frequency:** Quarterly.
+* **Metric:** (number of negative comments regarding the service/number of total comments regarding the service) * 100.
+* **Goal:** -20% in the next year.
+* **Measurement Frequency:** Annually.
 <br />
 
 [:arrow_up: **GO TO INDEX**](https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/wiki/Executive%E2%80%90Summary#index)
