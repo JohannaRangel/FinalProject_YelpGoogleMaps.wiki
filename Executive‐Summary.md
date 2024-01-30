@@ -225,10 +225,11 @@ Reduce 1-star reviews.
 - **Seaborn & Matplotlib:** Visualization tools for EDA in **Python**.
 - **Pandas:** Data handling.
 - **Pyarrow:** Used for data extraction & and fast data manipulation. 
-- **Vertex AI:** Used to  automate, standardize, and manage ML on Google Cloud.
+- **Transformers:** Used to manage ML.
 - **Big Query:** Datawarehouse.
-- **DataFlow:** Pipelines & task automation.
-- **Looker:** Cloud visualization.
+- **Cloud Functions:** Data treatment & Task automation.
+- **Power BI:** Dashboards & Visualization.
+- **Streamlit:** cloud deployment.
 <p align="center">
   <img src="https://github.com/JohannaRangel/FinalProject_YelpGoogleMaps/blob/main/assets/Stack.png" width="700" alt="stack">
 </p>
