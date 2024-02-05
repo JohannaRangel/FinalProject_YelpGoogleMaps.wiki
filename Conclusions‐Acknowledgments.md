@@ -1,3 +1,11 @@
+## <img src="https://avatars.githubusercontent.com/u/135461711?v=4" width=115><br>Gabriel Verón 
+
+During this project, I was able to appreciate the value of reviews, their impact, and the knowledge that can be gained from them. I was able to learn and develop the skills that my role had to perform, discovering a new area from which I have a lot to learn.
+
+Communication and teamwork were essential to face this challenge, since each of the members took a critical role in its development. I am grateful to the team formed, since each one was able to assume the responsibilities that their role implies, fulfilling goals and effectively communicating the achievements.
+
+<br />[![github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EGabrielV/) [![Linkdin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-gabriel-ver%C3%B3n-86897a230/) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielveron2011@gmail.com)<br />
+---
 ## <img src="https://avatars.githubusercontent.com/u/120042696?v=4" width=115><br>Gretel Sánchez 
 
 Review analysis is a highly valuable tool for companies as it provides a detailed insight into the preferences and grievances of their customers. In this project, we have taken on the task of examining these opinions to understand what pleases and displeases consumers.
@@ -17,11 +25,4 @@ This team working experience for the final project was exceptionally enriching. 
 I want to express my gratitude to God, my family, Soledad Alvarez (Scrum Master), Angela Aguirre (Product Owner), the instructors who supported me during this journey, the overall Henry team, and especially my dear teammates. We did it! I am deeply thankful for this experience and the success achieved.
 
 <br />[![github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JohannaRangel/) [![Linkdin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rangeljohanna/) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:johannarangel14@gmail.com)<br /> 
-
-## <img src="https://avatars.githubusercontent.com/u/135461711?v=4" width=115><br>Gabriel Verón 
-
-During this project, I was able to appreciate the value of reviews, their impact, and the knowledge that can be gained from them. I was able to learn and develop the skills that my role had to perform, discovering a new area from which I have a lot to learn.
-
-Communication and teamwork were essential to face this challenge, since each of the members took a critical role in its development. I am grateful to the team formed, since each one was able to assume the responsibilities that their role implies, fulfilling goals and effectively communicating the achievements.
-
-<br />[![github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EGabrielV/) [![Linkdin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-gabriel-ver%C3%B3n-86897a230/) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielveron2011@gmail.com)<br />
+---
